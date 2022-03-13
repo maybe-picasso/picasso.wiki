@@ -4,6 +4,9 @@ Welcome to the picasso wiki!
 ### 와이어프레임
 - [피그마](https://www.figma.com/file/PMQShIkFF6IUO220oz2oWS/%ED%94%BC%EC%B9%B4%EC%86%8C-UI?node-id=0%3A1)
 
+### 벤치마킹
+- [SKETCHFUL](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freegameplanet.com%2Fsketchful-browser-game%2F&psig=AOvVaw3Ipb2D3Nb8Oxr4EgvVcdKO&ust=1647237351380000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCe0ryzwvYCFQAAAAAdAAAAABAD)
+
 ### 디자인 컨셉 참고
 - https://www.behance.net/gallery/108301233/ARRET-Jogo-de-Tabuleiro
 - https://www.behance.net/gallery/129523803/Board-game-Reactivity
